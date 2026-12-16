@@ -3,7 +3,7 @@
         hardware/interfaces/compatibility_matrices/compatibility_matrix.202504.xml
         out_system/soong/.intermediates/kernel/configs/b/android-6.12/kernel_config_b_6.12/matrix_kernel_config_b_6.12.xml
 -->
-<compatibility-matrix version="9.0" type="framework" level="202504">
+<compatibility-matrix version="8.0" type="framework" level="202504">
     <hal format="aidl">
         <name>android.hardware.audio.core</name>
         <version>1-3</version>

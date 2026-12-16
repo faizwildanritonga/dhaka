@@ -3,7 +3,7 @@
         hardware/interfaces/compatibility_matrices/compatibility_matrix.5.xml
         out_system/soong/.intermediates/kernel/configs/r/android-5.4/kernel_config_r_5.4/matrix_kernel_config_r_5.4.xml
 -->
-<compatibility-matrix version="9.0" type="framework" level="5">
+<compatibility-matrix version="8.0" type="framework" level="5">
     <hal format="hidl">
         <name>vendor.oppo.engnative.engineer</name>
         <interface>

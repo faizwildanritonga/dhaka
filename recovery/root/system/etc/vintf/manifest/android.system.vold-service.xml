@@ -2,7 +2,7 @@
     Input:
         system/vold/android.system.vold-service.xml
 -->
-<manifest version="9.0" type="framework">
+<manifest version="8.0" type="framework">
     <hal format="aidl">
         <name>android.system.vold</name>
         <fqname>IVold/default</fqname>
