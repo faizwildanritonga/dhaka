@@ -53,8 +53,6 @@
 /logo                emmc   /dev/block/by-name/logo              flags=display=logo;slotselect;backup=1;flashimg=1
 /fbootlogo           emmc   /dev/block/by-name/fbootlogo         flags=display=fbootlogo;backup=1;flashimg=1
 /calinv              emmc   /dev/block/by-name/calinv            flags=display=calinv;backup=1;flashimg=1
-/ztecfg              emmc   /dev/block/by-name/ztecfg            flags=display=ztecfg;backup=1;flashimg=1
-/ztepersist          emmc   /dev/block/by-name/ztepersist        flags=display=ztepersist;backup=1;flashimg=1
 
 ## Dynamic (super) logical partitions
 /system              erofs  system                               flags=display=system;logical;slotselect;backup=1;flashimg=1
