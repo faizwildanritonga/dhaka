@@ -69,3 +69,8 @@ PRODUCT_PACKAGES += \
 
 # OrangeFox 
 OF_MAINTAINER := Massatriof16
+OF_SCREEN_H=2400
+OF_STATUS_H=100            # Tinggi area status bar/notch dalam piksel (default: 72)
+OF_STATUS_INDENT_LEFT=48   # Jarak aman ikon dari tepi kiri
+OF_STATUS_INDENT_RIGHT=48  # Jarak aman ikon dari tepi kanan
+OF_HIDE_NOTCH=1
