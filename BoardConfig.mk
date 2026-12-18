@@ -34,8 +34,7 @@ AB_OTA_PARTITIONS += \
     vbmeta_system \
     vbmeta_vendor
 
-TARGET_SCREEN_HEIGHT := 1640
-TARGET_SCREEN_WIDTH := 720
+
 
 # vendor_boot configuration
 TARGET_NO_RECOVERY := true
@@ -73,7 +72,7 @@ TARGET_BOOTLOADER_BOARD_NAME := dhaka
 TARGET_NO_BOOTLOADER := true
 
 # Display
-TARGET_SCREEN_DENSITY := 320
+TARGET_SCREEN_DENSITY := 480
 
 
 # Load from recovery ramdisk
