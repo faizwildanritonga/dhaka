@@ -14,7 +14,7 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 # Inherit some common TWRP stuff.
 $(call inherit-product, vendor/twrp/config/common.mk)
 
-# Inherit from Z2577 device
+# Inherit from dhaka device
 $(call inherit-product, device/realme/dhaka/device.mk)
 
 PRODUCT_DEVICE := dhaka

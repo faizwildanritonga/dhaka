@@ -72,7 +72,7 @@ TARGET_BOOTLOADER_BOARD_NAME := dhaka
 TARGET_NO_BOOTLOADER := true
 
 # Display
-TARGET_SCREEN_DENSITY := 480
+TARGET_SCREEN_DENSITY := 320
 
 
 # Load from recovery ramdisk
