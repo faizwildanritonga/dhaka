@@ -163,7 +163,7 @@ TW_INCLUDE_LPTOOLS := true
 TW_INCLUDE_AVBCTL := true
 TW_INCLUDE_ZSTD := true
 TW_BRIGHTNESS_PATH := "/sys/class/backlight/sprd_backlight/brightness"
-TW_MAX_BRIGHTNESS := 255
+TW_MAX_BRIGHTNESS := 2000
 TW_DEFAULT_BRIGHTNESS := 200
 
 

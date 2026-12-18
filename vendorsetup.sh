@@ -11,6 +11,7 @@
 #	See <http://www.gnu.org/licenses/>.
 #
 FDEVICE="dhaka"
+export OF_SCREEN_H=2400
 
 fox_get_target_device() {
 local chkdev=$(echo "$BASH_SOURCE" | grep -w $FDEVICE)
