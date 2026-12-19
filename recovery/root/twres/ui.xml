@@ -14,7 +14,7 @@
 		<xml name="%fox_theme_path%/accent.xml"  default="/twres/themes/accent.xml"/>
 
 		<xml name="/twres/resources/vars.xml"/>
-		<xml name="/twres/resources/z2577.xml"/>
+		<xml name="/twres/resources/dhaka.xml"/>
 		<xml name="/twres/resources/images.xml"/>
 		<xml name="/twres/resources/styles.xml"/>
 	

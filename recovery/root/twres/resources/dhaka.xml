@@ -1,5 +1,5 @@
 <?xml version="1.0"?>
-<!-- Z2577 (720x1640) theme overrides, included after vars.xml. -->
+<!-- dhaaka (720x1640) theme overrides, included after vars.xml. -->
 <recovery>
 	<variables>
 		<!-- Compact list rows so the six additions entries fit above the navbar. -->

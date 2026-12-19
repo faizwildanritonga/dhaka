@@ -10,26 +10,16 @@
 #	This software is released under GPL version 3 or any later version.
 #	See <http://www.gnu.org/licenses/>.
 #
-FDEVICE="dhaka"
 
-
-fox_get_target_device() {
-local chkdev=$(echo "$BASH_SOURCE" | grep -w $FDEVICE)
-   if [ -n "$chkdev" ]; then
-      FOX_BUILD_DEVICE="$FDEVICE"
-   else
-      chkdev=$(set | grep BASH_ARGV | grep -w $FDEVICE)
-      [ -n "$chkdev" ] && FOX_BUILD_DEVICE="$FDEVICE"
-   fi
-}
-
-if [ -z "$1" -a -z "$FOX_BUILD_DEVICE" ]; then
-   fox_get_target_device
-fi
-
-if [ "$1" = "$FDEVICE" -o "$FOX_BUILD_DEVICE" = "$FDEVICE" ]; then
+export OF_SCREEN_H=2400
+export OF_STATUS_H=100
+export OF_HIDE_NOTCH=1
+export OF_STATUS_INDENT_LEFT=140
+export OF_STATUS_INDENT_RIGHT=140
+export OF_OPTIONS_LIST_NUM=6
+export OF_USE_GREEN_LED=0
 	export LC_ALL="C"
-	export FOX_BUILD_DEVICE=dhaka
+	export FOX_BUILD_DEVICE="dhaka"
 	export FOX_AB_DEVICE=1
 	export FOX_VIRTUAL_AB_DEVICE=1
 	export FOX_VANILLA_BUILD=1
@@ -51,4 +41,3 @@ if [ "$1" = "$FDEVICE" -o "$FOX_BUILD_DEVICE" = "$FDEVICE" ]; then
 	export FOX_MISCELLANEOUS_ROOT_DIRECTORY=/sdcard
 	export FOX_ENABLE_KERNELSU_SUPPORT=1
 	export FOX_BUILD_TYPE=Unofficial
-fi
