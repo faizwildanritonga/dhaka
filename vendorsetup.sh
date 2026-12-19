@@ -11,8 +11,8 @@
 #See <http://www.gnu.org/licenses/>.
 #
 
-export OF_SCREEN_H=1600
-export OF_STATUS_H=84
+export OF_SCREEN_H=1700
+export OF_STATUS_H=82
 export OF_HIDE_NOTCH=1
 export OF_STATUS_INDENT_LEFT=140
 export OF_STATUS_INDENT_RIGHT=140
