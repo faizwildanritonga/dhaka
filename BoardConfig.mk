@@ -12,9 +12,8 @@ ALLOW_MISSING_DEPENDENCIES := true
 BUILD_BROKEN_DUP_RULES := true
 BUILD_BROKEN_ELF_PREBUILT_PRODUCT_COPY_FILES := true
 
-TARGET_SCREEN_DENSITY := 360
-TARGET_SCREEN_HEIGHT := 1700
-TARGET_SCREEN_WIDTH := 720
+TARGET_SCREEN_DENSITY := 320
+
 
 # Load modules
 TW_LOAD_VENDOR_MODULES := "himax_mmi-modules.ko chipone-tddi-modules.ko focaltech_touch-modules.ko ilitek_9883c-modules.ko hung_task_enhance.ko jadard_touch-modules.ko omnivision_tcm-modules.ko omnivision_tcm_v2-modules.ko sprd_tcpm.ko"
