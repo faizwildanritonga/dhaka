@@ -12,6 +12,9 @@ ALLOW_MISSING_DEPENDENCIES := true
 BUILD_BROKEN_DUP_RULES := true
 BUILD_BROKEN_ELF_PREBUILT_PRODUCT_COPY_FILES := true
 
+TARGET_SCREEN_DENSITY := 320
+TARGET_SCREEN_HEIGHT := 1600
+TARGET_SCREEN_WIDTH := 720
 
 # Load modules
 TW_LOAD_VENDOR_MODULES := "himax_mmi-modules.ko chipone-tddi-modules.ko focaltech_touch-modules.ko ilitek_9883c-modules.ko hung_task_enhance.ko jadard_touch-modules.ko omnivision_tcm-modules.ko omnivision_tcm_v2-modules.ko sprd_tcpm.ko"
@@ -162,9 +165,7 @@ TW_INCLUDE_ZSTD := true
 TW_BRIGHTNESS_PATH := "/sys/class/backlight/sprd_backlight/brightness"
 TW_MAX_BRIGHTNESS := 2000
 TW_DEFAULT_BRIGHTNESS := 200
-TARGET_SCREEN_DENSITY := 450
-TARGET_SCREEN_HEIGHT := 1080
-TARGET_SCREEN_WIDTH := 1920
+
 TW_MTP_DEVICE :="Realme Note 80"
 TW_CUSTOM_CPU_POS := "300"
 TW_CUSTOM_CLOCK_POS := "70"

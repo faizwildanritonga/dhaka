@@ -4,40 +4,40 @@
 #
 #	OrangeFox is free software: you can redistribute it and/or modify
 #	it under the terms of the GNU General Public License as published by
-#	the Free Software Foundation, either version 3 of the License, or
-#	any later version.
+#the Free Software Foundation, either version 3 of the License, or
+#any later version.
 #
-#	This software is released under GPL version 3 or any later version.
-#	See <http://www.gnu.org/licenses/>.
+#This software is released under GPL version 3 or any later version.
+#See <http://www.gnu.org/licenses/>.
 #
 
-export OF_SCREEN_H=2400
-export OF_STATUS_H=100
+export OF_SCREEN_H=1600
+export OF_STATUS_H=84
 export OF_HIDE_NOTCH=1
 export OF_STATUS_INDENT_LEFT=140
 export OF_STATUS_INDENT_RIGHT=140
 export OF_OPTIONS_LIST_NUM=6
 export OF_USE_GREEN_LED=0
-	export LC_ALL="C"
-	export FOX_BUILD_DEVICE="dhaka"
-	export FOX_AB_DEVICE=1
-	export FOX_VIRTUAL_AB_DEVICE=1
-	export FOX_VANILLA_BUILD=1
-	export FOX_USE_TAR_BINARY=1
-	export FOX_USE_SED_BINARY=1
-	export FOX_USE_GREP_BINARY=1
-	export FOX_USE_BUSYBOX_BINARY=1
-	export FOX_USE_LZ4_BINARY=1
-	export FOX_USE_ZSTD_BINARY=1
-	export FOX_USE_DATE_BINARY=1
-	export FOX_USE_XZ_UTILS=1
-	export FOX_DELETE_AROMAFM=1
-	export FOX_ALLOW_EARLY_SETTINGS_LOAD=1
-	export FOX_USE_UPDATED_MAGISKBOOT=1
-	export FOX_MOVE_MAGISK_INSTALLER_TO_RAMDISK=1
-	export FOX_USE_FSCK_EROFS_BINARY=1
-	export FOX_USE_PATCHELF_BINARY=1
-	export FOX_SETTINGS_ROOT_DIRECTORY=/data/recovery
-	export FOX_MISCELLANEOUS_ROOT_DIRECTORY=/sdcard
-	export FOX_ENABLE_KERNELSU_SUPPORT=1
-	export FOX_BUILD_TYPE=Unofficial
+export LC_ALL="C"
+export FOX_BUILD_DEVICE="dhaka"
+export FOX_AB_DEVICE=1
+export FOX_VIRTUAL_AB_DEVICE=1
+export FOX_VANILLA_BUILD=1
+export FOX_USE_TAR_BINARY=1
+export FOX_USE_SED_BINARY=1
+export FOX_USE_GREP_BINARY=1
+export FOX_USE_BUSYBOX_BINARY=1
+export FOX_USE_LZ4_BINARY=1
+export FOX_USE_ZSTD_BINARY=1
+export FOX_USE_DATE_BINARY=1
+export FOX_USE_XZ_UTILS=1
+export FOX_DELETE_AROMAFM=1
+export FOX_ALLOW_EARLY_SETTINGS_LOAD=1
+export FOX_USE_UPDATED_MAGISKBOOT=1
+export FOX_MOVE_MAGISK_INSTALLER_TO_RAMDISK=1
+export FOX_USE_FSCK_EROFS_BINARY=1
+export FOX_USE_PATCHELF_BINARY=1
+export FOX_SETTINGS_ROOT_DIRECTORY=/data/recovery
+export FOX_MISCELLANEOUS_ROOT_DIRECTORY=/sdcard
+export FOX_ENABLE_KERNELSU_SUPPORT=1
+export FOX_BUILD_TYPE=Unofficial
